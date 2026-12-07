@@ -1,0 +1,10 @@
+# HSPICE outputs
+*.mt*
+*.tr*
+*.ic*
+*.st*
+*.lis
+*.pa*
+*.sw*
+# PDK (licensed, not redistributed)
+pdk/

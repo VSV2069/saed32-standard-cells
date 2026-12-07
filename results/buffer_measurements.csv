@@ -1,0 +1,13 @@
+metric,unit,corner,schematic,extracted
+load_capacitance,fF,TT,20,20
+input_capacitance,aF,TT,177.73,47.28
+average_delay,ps,TT,72.35,106
+average_output_transition,ps,TT,74.94,85.54
+duty_cycle,%,FF,50.32,50.31
+average_dynamic_current,uA,FF,16.7,35.4
+peak_current,as_reported,FF,330.3,13.7
+leakage_current,uA,FF,24.8,16.8
+max_frequency,MHz,SS,3990,3280
+switching_point,V,SS,0.422,0.422
+max_load,fF,SS,166,147
+area,um2,-,-,5.08

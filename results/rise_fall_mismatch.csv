@@ -1,0 +1,13 @@
+cell,corner,metric,schematic_pct,extracted_pct
+inverter,TT,delay,13.8,11.3
+inverter,TT,transition,14.7,13.5
+inverter,SS,delay,6.3,11.3
+inverter,SS,transition,7.6,1.8
+inverter,FF,delay,20.8,23
+inverter,FF,transition,17,19
+buffer,TT,delay,2.2,3.8
+buffer,TT,transition,9.1,0.5
+buffer,SS,delay,0.85,2.3
+buffer,SS,transition,5.04,11.5
+buffer,FF,delay,15,10.5
+buffer,FF,transition,10.7,6.1
